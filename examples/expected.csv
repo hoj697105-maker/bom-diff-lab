@@ -1,0 +1,5 @@
+part,change,old_quantity,old_unit,new_quantity,new_unit
+DEMO-BRACKET,QUANTITY_CHANGED,2,PCS,3,PCS
+DEMO-CAP,UNIT_REVIEW,2,BOX,24,PCS
+DEMO-CLIP,REMOVED,1,PCS,,
+DEMO-SCREW,ADDED,,,8,PCS
